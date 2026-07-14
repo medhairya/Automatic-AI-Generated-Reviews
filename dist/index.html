@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Easy Review & Feedback - Physiotherapy Clinic</title>
+  
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <script type="module" crossorigin src="/assets/index-1ur4ByMf.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-X2mCwFRV.css">
+</head>
+<body>
+
+  <!-- Floating Settings Button (Admin) -->
+  <button id="admin-toggle-btn" class="settings-fab" aria-label="Open Admin Settings">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-spin"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+  </button>
+
+  <div class="app-card">
+    <!-- CLINIC HEADER BRANDING -->
+    <header class="clinic-header">
+      <div class="logo-container">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+      </div>
+      <h1 id="header-clinic-name">Elite Physiotherapy</h1>
+      <p id="header-doctor-name" class="doctor-badge">Dr. Ananya Sharma (PT)</p>
+    </header>
+
+    <!-- SCREEN 1: WELCOME & LANGUAGE SELECT -->
+    <section id="screen-welcome" class="app-screen active">
+      <div class="hero-section">
+        <h2>Welcome to Our Clinic</h2>
+        <p class="subtitle">Thank you for choosing us for your health journey. Share your feedback in 1-click!</p>
+      </div>
+
+      <div class="form-group">
+        <label class="section-label">Select Your Language / भाषा चुनें</label>
+        <div class="language-grid">
+          <button class="lang-card" data-lang="en">
+            <span class="flag-icon">🇬🇧</span>
+            <span class="lang-name">English</span>
+          </button>
+          
+          <button class="lang-card" data-lang="hi">
+            <span class="flag-icon">🇮🇳</span>
+            <span class="lang-name">Hindi (हिंदी)</span>
+          </button>
+          
+          <button class="lang-card" data-lang="state" id="state-lang-btn">
+            <span class="flag-icon">🚩</span>
+            <span class="lang-name" id="state-lang-label">State Language</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="welcome-footer-info">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="info-icon"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+        <span>Takes less than 30 seconds to complete</span>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: TREATMENT & EXPERIENCE SELECTOR -->
+    <section id="screen-treatment" class="app-screen">
+      <button class="btn-back" id="back-to-welcome">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="t-back">Back</span>
+      </button>
+
+      <div class="screen-title-area">
+        <h2 class="t-customize-title">Tell us about your recovery</h2>
+        <p class="subtitle t-customize-subtitle">Choose the therapy you took and your overall experience below.</p>
+      </div>
+
+      <!-- Treatment Chips -->
+      <div class="form-group">
+        <label class="section-label t-label-treatment">What treatment did you receive?</label>
+        <div class="chips-container" id="treatment-chips">
+          <!-- Dynamic Chips will be inserted here -->
+        </div>
+      </div>
+
+      <!-- Vibe/Experience Selector -->
+      <div class="form-group">
+        <label class="section-label t-label-experience">How was your recovery experience?</label>
+        <div class="vibe-selector">
+          <button class="vibe-card active" data-vibe="excellent">
+            <span class="vibe-emoji">🚀</span>
+            <span class="vibe-text t-vibe-exc">Excellent Relief</span>
+          </button>
+          
+          <button class="vibe-card" data-vibe="friendly">
+            <span class="vibe-emoji">💖</span>
+            <span class="vibe-text t-vibe-fri">Caring & Friendly</span>
+          </button>
+          
+          <button class="vibe-card" data-vibe="professional">
+            <span class="vibe-emoji">👨‍⚕️</span>
+            <span class="vibe-text t-vibe-pro">Very Professional</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Submit / Generate Review Button -->
+      <button id="generate-review-btn" class="btn-primary">
+        <span class="t-btn-generate">Generate AI Review</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275Z"/><path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5Z"/><path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z"/></svg>
+      </button>
+    </section>
+
+    <!-- SCREEN 3: REVIEW OUTPUT & SUBMIT -->
+    <section id="screen-result" class="app-screen">
+      <button class="btn-back" id="back-to-treatment">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="t-back">Back</span>
+      </button>
+
+      <div class="screen-title-area">
+        <h2 class="t-result-title">Your Review is Ready!</h2>
+        <p class="subtitle t-result-subtitle">We generated a natural, authentic review based on your feedback.</p>
+      </div>
+
+      <!-- Generating loader -->
+      <div id="review-loader" class="loader-container">
+        <div class="spinner"></div>
+        <p class="t-loading-text">Crafting a professional review...</p>
+      </div>
+
+      <!-- Review content card (shown when generated) -->
+      <div id="review-content-card" class="review-box-container hidden">
+        <div class="review-textarea-wrapper">
+          <textarea id="generated-review-text" rows="5" class="review-textarea" aria-label="Generated Review Content"></textarea>
+          <span class="badge-ai">Gemini AI</span>
+        </div>
+
+        <!-- Progress Steps to maximize conversion -->
+        <div class="progress-steps">
+          <div class="step-item active" id="step-copy-indicator">
+            <span class="step-num">1</span>
+            <span class="step-label t-step-copy-lbl">Copy Review</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-item" id="step-paste-indicator">
+            <span class="step-num">2</span>
+            <span class="step-label t-step-paste-lbl">Submit on Google</span>
+          </div>
+        </div>
+
+        <div class="action-grid">
+          <!-- Step 1: Copy Review Button -->
+          <button id="copy-review-btn" class="btn-secondary">
+            <span class="copy-text">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span class="t-btn-copy">Copy to Clipboard</span>
+            </span>
+            <span class="copied-success-msg hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span class="t-btn-copied">Copied! Ready to Paste</span>
+            </span>
+          </button>
+
+          <!-- Step 2: Open Google Review (Requires copy first or enabled immediately) -->
+          <button id="submit-google-btn" class="btn-primary btn-pulse disabled">
+            <span class="t-btn-submit">Paste & Submit on Google</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </button>
+        </div>
+
+        <!-- Quick Help instructions for patients -->
+        <div class="instructions-card">
+          <h4>💡 Quick Instructions:</h4>
+          <ol>
+            <li class="t-inst-1">Tap <strong>"Copy to Clipboard"</strong> above.</li>
+            <li class="t-inst-2">Tap <strong>"Paste & Submit on Google"</strong> (opens Google Maps).</li>
+            <li class="t-inst-3">Tap 5 stars, hold down in the review box, select <strong>"Paste"</strong> and tap <strong>Post</strong>!</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMIN SETTINGS DRAWER / SCREEN -->
+    <section id="screen-admin" class="app-screen">
+      <button class="btn-back" id="close-admin">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span>Close Panel</span>
+      </button>
+
+      <div class="screen-title-area">
+        <h2>Clinic Administration</h2>
+        <p class="subtitle">Configure your clinic details, Gemini API Key, and review target URL. Saved locally on this browser.</p>
+      </div>
+
+      <form id="admin-settings-form" class="settings-form">
+        <!-- Clinic Name -->
+        <div class="form-group">
+          <label for="input-clinic-name">Clinic Name</label>
+          <input type="text" id="input-clinic-name" required placeholder="e.g., Elite Physiotherapy & Rehab">
+        </div>
+
+        <!-- Doctor Details -->
+        <div class="form-group">
+          <label for="input-doctor-name">Doctor Name (PT)</label>
+          <input type="text" id="input-doctor-name" placeholder="e.g., Dr. Ananya Sharma (PT)">
+        </div>
+
+        <!-- Google Review Link -->
+        <div class="form-group">
+          <label for="input-google-link">Google Review Page URL</label>
+          <input type="url" id="input-google-link" required placeholder="e.g., https://search.google.com/.../writereview">
+          <small class="form-help">Ensure this is the direct "write a review" URL for your business.</small>
+        </div>
+
+        <!-- Services -->
+        <div class="form-group">
+          <label for="input-services">Services (Comma-separated)</label>
+          <textarea id="input-services" rows="3" required placeholder="e.g., Back Pain, Sports Injury, Rehabilitation"></textarea>
+          <small class="form-help">These will show as selectable chips for patients.</small>
+        </div>
+
+        <!-- Statewide Language -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-lang-name">Statewide Language Name</label>
+            <input type="text" id="input-lang-name" required placeholder="e.g., Marathi, Tamil, Kannada">
+          </div>
+          <div class="form-group">
+            <label for="input-lang-native">Native Name (Native script)</label>
+            <input type="text" id="input-lang-native" required placeholder="e.g., मराठी, தமிழ், ಕನ್ನಡ">
+          </div>
+          <div class="form-group">
+            <label for="input-lang-code">ISO Code</label>
+            <input type="text" id="input-lang-code" required maxlength="5" placeholder="e.g., mr, ta, kn">
+          </div>
+        </div>
+
+        <!-- Gemini API Key -->
+        <div class="form-group">
+          <label for="input-api-key">Gemini API Key</label>
+          <input type="password" id="input-api-key" placeholder="Enter Gemini API Key">
+          <small class="form-help">Leave empty to use the pre-configured backend/config API key if available.</small>
+        </div>
+
+        <!-- Actions -->
+        <div class="admin-actions">
+          <button type="submit" class="btn-primary">Save Settings</button>
+          <button type="button" id="reset-settings-btn" class="btn-secondary text-danger">Reset to Defaults</button>
+        </div>
+      </form>
+
+      <!-- QR Code Section -->
+      <div class="qr-container-box">
+        <h3>Your Review QR Code</h3>
+        <p class="subtitle">Print this QR code and display it at the counter for customers to scan!</p>
+        
+        <div id="qr-code-display" class="qr-canvas-wrapper">
+          <!-- QR Canvas will render here -->
+        </div>
+
+        <button id="download-qr-btn" class="btn-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Download QR Image
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer brand -->
+    <footer class="app-footer">
+      <p>Powered by SmartReview & Gemini AI</p>
+    </footer>
+  </div>
+
+  <!-- QR Code generation library (from CDN fallback or Vite package) -->
+  <!-- We will load it client-side for QR generation -->
+</body>
+</html>
